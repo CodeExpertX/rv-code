@@ -62,6 +62,7 @@ Compact density stays compact (unchanged on purpose).
 | Default themes | `src/vs/workbench/services/themes/common/workbenchThemeService.ts` (`ThemeSettingDefaults`, `COLOR_THEME_*_INITIAL_COLORS`) |
 | Chrome sizing | `src/vs/workbench/browser/parts/*/media/*.css`, `editorTabsControl.ts`, `activitybarPart.ts` |
 | Product identity | `product.json` (name, app ids, protocols — done) |
+| Design preview | `design/preview/index.html` — interactive workbench mockup built from these exact tokens (dark/light toggle) |
 
 Our themes layer on top of upstream `2026-dark/light.json` via `include`, so
 upstream syntax-color work keeps flowing in and our diff stays reviewable.
