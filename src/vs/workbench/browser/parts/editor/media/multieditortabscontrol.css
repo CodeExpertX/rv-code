@@ -115,7 +115,7 @@
 	cursor: pointer;
 	height: var(--editor-group-tab-height);
 	box-sizing: border-box;
-	padding-left: 10px;
+	padding-left: 12px; /* rv-code redesign: a touch more breathing room (was 10px) */
 	outline-offset: -2px;
 }
 

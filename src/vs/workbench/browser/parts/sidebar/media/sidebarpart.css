@@ -21,7 +21,9 @@
 }
 
 .monaco-workbench .part.sidebar > .title > .title-label h2 {
-	text-transform: uppercase;
+	/* rv-code redesign: calmer sidebar title — normal case, gentle tracking */
+	text-transform: none;
+	letter-spacing: 0.01em;
 }
 
 .monaco-workbench .viewlet .collapsible.header .title {

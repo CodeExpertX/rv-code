@@ -14,6 +14,18 @@
   "contributes": {
     "themes": [
       {
+        "id": "RV Dark",
+        "label": "%rvDarkThemeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rv-dark.json"
+      },
+      {
+        "id": "RV Light",
+        "label": "%rvLightThemeLabel%",
+        "uiTheme": "vs",
+        "path": "./themes/rv-light.json"
+      },
+      {
         "id": "Light 2026",
         "label": "%light2026ThemeLabel%",
         "uiTheme": "vs",

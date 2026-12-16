@@ -46,10 +46,10 @@ import { IHostService } from '../../../services/host/browser/host.js';
 
 export class ActivitybarPart extends Part {
 
-	static readonly ACTION_HEIGHT = 48;
+	static readonly ACTION_HEIGHT = 52; // rv-code redesign: airier activity bar (was 48)
 	static readonly COMPACT_ACTION_HEIGHT = 28;
 
-	static readonly ACTIVITYBAR_WIDTH = 48;
+	static readonly ACTIVITYBAR_WIDTH = 52; // rv-code redesign: airier activity bar (was 48)
 	static readonly COMPACT_ACTIVITYBAR_WIDTH = 36;
 
 	/** Narrower dimensions used when the floating panels (Modern UI) experiment is enabled. */
